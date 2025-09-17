@@ -1,0 +1,9 @@
+.custom-btn {
+  padding: 10px 15px;
+  margin: 8px;
+  border: none;
+  color: white;
+  font-size: 15px;
+  border-radius: 6px;
+  cursor: pointer;
+}
